@@ -1,0 +1,12 @@
+# Python 3.12.10. For the project's GPU build, install torch first as shown in README.md.
+torch==2.11.0
+scikit-learn==1.5.1
+numpy==1.26.4
+scipy==1.16.2
+matplotlib==3.10.7
+nltk==3.9.2
+joblib==1.5.2
+rich==14.2.0
+tqdm==4.67.1
+python-docx==1.2.0
+lxml==6.0.2

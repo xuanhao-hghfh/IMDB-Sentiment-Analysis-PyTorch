@@ -1,0 +1,25 @@
+{
+  "note": "仅匹配首轮归档源码与新增教学注释和校验兼容逻辑的指定源码。原数据、配置、权重及其他模块必须保持完全一致。",
+  "files": {
+    "src/utils.py": [
+      "9b9cd3079bb15643109b498adb9d003c73676200623ec3da9ba37ab95dd78f7e",
+      "abb0f3976555e0ff72c3490f940e6fa66573a2cb8d264a346c60e455c807d1fc"
+    ],
+    "src/preprocess.py": [
+      "ff6636156f5102ccd84d538def4a05d18aa69397b640567daad36c016ed57fbe",
+      "5f9c6b808bc28ee546589f55544e2af4eb1eb76161e39880ac5765a39e32fd57"
+    ],
+    "src/dataset.py": [
+      "faf1a00cb7a6fae350cd601cc0500861d1c23eed10010e19e7d22314b73daf0e",
+      "a7c0f6918a7503f9728dc697043dd4a2d82aa5eb60ca71523889af1fa85bb6f5"
+    ],
+    "src/vocab.py": [
+      "de56b10fde70520ab41a5bb4e0438b7a418b051301da969a393ac36e9c75b581",
+      "4a50432c5df4238e62751bd5ca071223b438ca068ba95cd0b63cd627c44dc1ce"
+    ],
+    "src/deep_runner.py": [
+      "d180ebb2c34890d5fbe7552ab53c1f9c74b26f8869fca48d81c47af897818d05",
+      "902489ef3097efe31f710615f6add863f2cc0639f33988e10ab80cae981108ad"
+    ]
+  }
+}

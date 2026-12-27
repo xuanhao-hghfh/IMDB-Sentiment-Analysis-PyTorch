@@ -1,0 +1,54 @@
+# 本地开发环境、缓存和凭据
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log
+
+# 原始语料、预处理数据和模型只在本地保存
+/data/*
+!/data/下载说明.md
+/checkpoints/
+aclImdb/
+aclImdb_v1.tar.gz
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+
+# 课程材料、个人报告、答辩笔记和排版中间文件
+/*.pdf
+/*.docx
+/答辩速查.md
+/EXPERIMENTS.md
+/.report_qa_*/
+
+# 实验摘要另存于docs/results，避免旧的运行状态和输出目录影响复现
+/result/**
+
+# 预处理核对、融合与报告生成依赖的原始记录和图表
+!/result/logs/
+!/result/logs/split_info.json
+!/result/evaluation/
+!/result/evaluation/tfidf_lr_val_predictions.csv
+!/result/evaluation/tfidf_lr_val_summary.csv
+!/result/evaluation/tfidf_lr_val_mcnemar.csv
+!/result/figures/
+!/result/figures/tfidf_lr_val_confusion.png
+!/result/figures/tfidf_lr_val_roc.png

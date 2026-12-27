@@ -1,0 +1,19 @@
+{
+    "dataset": "IMDB",
+    "random_seed": 42,
+    "original_samples": 25000,
+    "unique_samples": 24902,
+    "duplicate_samples": 98,
+    "train_size": 19921,
+    "val_size": 4981,
+    "train_distribution": {
+        "negative": 9945,
+        "positive": 9976
+    },
+    "val_distribution": {
+        "negative": 2486,
+        "positive": 2495
+    },
+    "overlap_count": 0,
+    "overlap_ids": []
+}

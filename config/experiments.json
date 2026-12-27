@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "batch_size": 64,
+  "dim": 128,
+  "max_epochs": 16,
+  "early_stop": 4,
+  "weight_decay": 0.01,
+  "clip_norm": 1.0,
+  "lr_factor": 0.5,
+  "lr_patience": 1,
+  "word_epochs": 5,
+  "architectures": {
+    "textcnn": {"channels": 128, "kernels": [3, 4, 5], "dropout": 0.5},
+    "bilstm": {"hidden": 128, "dropout": 0.4}
+  },
+  "experiments": {
+    "textcnn_random": {"model": "textcnn", "embedding": "random", "lr": 0.002},
+    "bilstm_random": {"model": "bilstm", "embedding": "random", "lr": 0.001},
+    "textcnn_w2v_frozen": {"model": "textcnn", "embedding": "frozen", "lr": 0.002},
+    "textcnn_w2v_tuned": {"model": "textcnn", "embedding": "tuned", "lr": 0.002},
+    "textcnn_lr_low": {"model": "textcnn", "embedding": "random", "lr": 0.001},
+    "bilstm_lr_low": {"model": "bilstm", "embedding": "random", "lr": 0.0005}
+  }
+}
